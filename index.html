@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Mama dan Adik ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 25px 15px;
+  background: linear-gradient(135deg, #fff0f3, #fce4ec);
+  color: #79515e;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+h1 { font-size: 38px; font-weight: normal; }
+
+p { line-height: 1.9; font-size: 17px; }
+
+.container {
+  max-width: 650px;
+  margin: auto;
+}
+
+.foto {
+  width: 100%;
+  border: 8px solid white;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px #bd829755;
+}
+
+button {
+  background: #d98fa0;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 15px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.surat {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  margin: 20px 0;
+  box-shadow: 0 5px 20px #bd829722;
+  text-align: left;
+  line-height: 1.9;
+}
+
+.hidden { display: none; }
+
+.heart {
+  font-size: 25px;
+  color: #d98fa0;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<div id="awal">
+  <div class="heart">♡ ♡ ♡</div>
+  <h1>Hey, Mama & Adik...</h1>
+
+  <p>
+    Sebelum membaca, boleh minta waktunya sebentar?
+    Ada sesuatu yang sudah lama ingin aku sampaikan.
+    Biarkan lagu ini menemani kalian, ya. 🤍
+  </p>
+
+  <img class="foto"
+       src="foto-keluarga.webp.jpg"
+       alt="Foto kita bertiga">
+
+  <p><i>My home is wherever you both are.</i></p>
+
+  <audio id="musik" autoplay loop>
+    <source src="nina.mp3.m4a" type="audio/mp4">
+  </audio>
+
+  <p>🎵 Nina — .Feast</p>
+  <p><small>Jika musik belum berbunyi, tekan tombol di bawah.</small></p>
+
+  <button onclick="putarMusik()">▶ Putar musik</button>
+  <br>
+  <button onclick="masuk()">BUKA PESANKU ❤️</button>
+</div>
+
+<div id="isi" class="hidden">
+
+  <h1>Ada dua surat untuk kalian 💌</h1>
+
+  <img class="foto"
+       src="foto-keluarga.webp.jpg"
+       alt="Keluarga kecilku">
+
+  <p>
+    Aku mungkin tidak selalu pandai mengungkapkan rasa sayang.
+    Tapi kali ini, aku ingin kalian membaca sesuatu dari hatiku.
+  </p>
+
+  <button onclick="buka('mama')">💌 Untuk Mama</button>
+  <button onclick="buka('adik')">💌 Untuk Adikku</button>
+
+  <div id="mama" class="surat hidden">
+    <h2>Untuk Mama 🤍</h2>
+
+    <p>
+    Ma, mungkin aku belum bisa memberikan semua yang Mama inginkan.
+    Tapi ada satu hal yang ingin Mama tahu: salah satu alasan aku
+    terus berusaha dan bertahan di tempat orang adalah karena aku
+    ingin melihat Mama bahagia.
+    </p>
+
+    <p>
+    Aku ingin suatu hari nanti bisa mengajak Mama jalan-jalan,
+    membelikan apa yang Mama mau, dan membuat Mama tidak perlu
+    terlalu banyak memikirkan kesulitan hidup.
+    </p>
+
+    <p>
+    Maaf kalau selama ini aku belum bisa menjadi anak yang sempurna.
+    Aku mungkin tidak selalu mengatakannya, tapi aku sayang sekali
+    sama Mama.
+    </p>
+
+    <p>
+    Terima kasih sudah menjadi rumah untukku, tempat aku selalu
+    ingin pulang.
+    </p>
+
+    <p><i>Dari anakmu, yang selalu ingin membahagiakan Mama. ❤️</i></p>
+  </div>
+
+  <div id="adik" class="surat hidden">
+    <h2>Untuk Adikku 🧸</h2>
+
+    <p>
+    Dek, tumbuhlah menjadi seseorang yang jauh lebih baik daripada
+    kakak. Jangan merasa harus menjalani hidup seperti kakak.
+    Kalau kakak pernah salah langkah, pernah kesulitan, atau harus
+    berjuang sendirian, kakak berharap kamu tidak perlu merasakan
+    hal yang sama.
+    </p>
+
+    <p>
+    Kejar pendidikanmu, punya cita-cita yang tinggi, dan jangan
+    takut bermimpi. Jangan buru-buru menjadi dewasa.
+    Nikmati masa tumbuhmu dan jadilah orang baik tanpa harus
+    mengorbankan kebahagiaanmu sendiri.
+    </p>
+
+    <p>
+    Kakak mungkin tidak selalu ada di sampingmu, tapi kakak akan
+    selalu ingin menjadi orang yang bisa kamu andalkan.
+    Kalau suatu hari kamu merasa lelah atau sendirian,
+    jangan takut untuk mencari kakak, ya.
+    </p>
+
+    <p>
+    Kakak ingin kamu punya kehidupan yang lebih baik,
+    lebih bahagia, dan lebih indah.
+    </p>
+
+    <p><i>Dari kakakmu, yang selalu mendoakan masa depanmu. ❤️</i></p>
+  </div>
+
+  <h2>Untuk kalian berdua ❤️</h2>
+
+  <p>
+    Kalian adalah alasan aku ingin terus berusaha,
+    tumbuh, dan menjadi lebih baik.
+    Aku sayang kalian, lebih dari yang bisa aku tuliskan di sini.
+  </p>
+
+  <div class="heart">♡ ♡ ♡</div>
+
+</div>
+</div>
+
+<script>
+const musik = document.getElementById("musik");
+
+window.addEventListener("load", function() {
+  musik.volume = 0.7;
+  musik.play().catch(function() {
+    console.log("Autoplay diblokir browser.");
+  });
+});
+
+function putarMusik() {
+  musik.play();
+}
+
+function masuk() {
+  document.getElementById("awal").classList.add("hidden");
+  document.getElementById("isi").classList.remove("hidden");
+}
+
+function buka(nama) {
+  document.getElementById(nama).classList.toggle("hidden");
+}
+</script>
+
+</body>
+</html>
